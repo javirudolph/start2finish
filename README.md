@@ -57,13 +57,15 @@ renv::snapshot()
 ```  
 I will load some of the packages I know I will use in my work:
 ```r
-usethis::use_package("dplyr", "ggplot", "fitdistrplus")
+usethis::use_package("dplyr")
+usethis::use_package("ggplot2")
+usethis::use_package("fitdistrplus")
 ```  
 And then save the changes with
 ```r
 renv::snapshot()
 ```  
-After the snapshot, you can commit your changes, and push them to your repo so that your lockfile (`revn.lock`) is updated. Any time that new packages are loaded, you repeat these steps.  
+After the snapshot, you can commit your changes, and push them to your repo so that your lockfile (`renv.lock`) is updated. Any time that new packages are loaded, you repeat these steps.  
 You can create your first script, add a function with descriptions, and use `roxygen2` for that. You can find a short tutorial [here](https://javirudolph.github.io/RLadies-Gainesville-FL/20190429-Rudolph-packages/apr29presentation.html#1)
 ```r
 usethis::use_r("name of your script")
